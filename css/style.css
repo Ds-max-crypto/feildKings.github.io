@@ -1,0 +1,75 @@
+.container {
+width: 1024px;
+margin-left: auto;
+margin-right: auto;
+border: 2px solid black;
+padding: 10p;
+font-family: 'Gill Sans', 'Gill Sans MT','Trebuchet MS', sans-serif;
+}
+
+html{
+    height: 100%;
+}
+
+img {
+    padding-top: 5px;
+    padding-bottom: 5px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+header {
+height: 120px;
+color: red;
+text-align: center;
+}
+
+nav {
+    height: 40px;
+background-color: black;
+text-align: center;
+word-spacing: 10px;
+color: azure;
+padding-top: 5px;
+padding-bottom: 5px;
+}
+
+main {
+    height: 400px;
+    text-align: center; 
+    padding-top: 10px;
+    padding-left: 240px;
+    padding-right: 240px;
+    color: azure;
+    
+}
+
+footer {
+    height: 140px;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: azure;
+}
+
+body {
+    background-color: #2f3025;
+    background-image: url(../img/soccer1-domleroy-3991976.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.center {
+    display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+}
+
+.maps{
+    padding-bottom: 50px;
+}
+
